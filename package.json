@@ -1,0 +1,17 @@
+{
+  "name": "play-archived-cli",
+  "version": "1.0.0",
+  "description": "Gestor de procesos y monitor en tiempo real para CMD",
+  "main": "index.js",
+  "bin": {
+    "play": "./index.js"
+  },
+  "keywords": [
+    "cli",
+    "process-manager",
+    "monitor",
+    "cmd"
+  ],
+  "author": "deppdupp",
+  "license": "MIT"
+}
